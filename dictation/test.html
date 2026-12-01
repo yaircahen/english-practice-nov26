@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dictation season: sample saves</title>
+<style>body { font: 16px/1.5 system-ui, sans-serif; max-width: 640px; margin: 32px auto; padding: 0 16px; } button { font: inherit; display: block; width: 100%; text-align: start; margin: 8px 0; padding: 12px 14px; } small { color: #666; }</style>
+</head>
+<body>
+<h1>Dictation season: sample saves</h1>
+<p>Local addresses only. Each button replaces the season's save (and, where it says so, the November save) on this address, then opens the game.</p>
+<div id="list"></div>
+<script src="content.js"></script>
+<script>
+  const local = /^(localhost|127\.0\.0\.1|\[::1\]|10\.\d+\.\d+\.\d+|192\.168\.\d+\.\d+|172\.(1[6-9]|2\d|3[01])\.\d+\.\d+|[^.]+\.local)$/.test(location.hostname);
+  const KEY = 'hey1-dictation-v1', OLD = 'hey1-game-v1', C = window.DIVE;
+  const pad = n => String(n).padStart(2, '0'), iso = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+  const ago = n => { const d = new Date(); d.setDate(d.getDate() - n); return iso(d); };
+  const base = (o) => Object.assign({ version: 1, crossed: true, welcomed: true, hero: { name: 'גילעד' }, brought: [{ id: 'mp-pal-lion', e: '🦁', name: 'אריה' }, { id: 'aura-gold', e: '✨', name: 'הילת זהב' }, { id: 'ding-coin', e: '💰', name: 'מטבע זהב' }], startedOn: null, sittings: 0, cards: {}, met: [], lists: {}, days: {} }, o);
+  // a save after `sittings` dives, with the given words met and every card at `box`
+  function played(sittings, wordIds, box, lastAgo) {
+    const s = base({ startedOn: ago(sittings), sittings, met: wordIds.slice() });
+    wordIds.forEach((id, i) => ['spell', 'mean'].forEach(k => { const b = typeof box === 'function' ? box(i, k) : box; s.cards[`${id}:${k}`] = { box: b, last: sittings - lastAgo, up: ago(lastAgo), peak: b, miss: 0 }; }));
+    return s;
+  }
+  const ids = l => C.words.filter(w => w.list === l).map(w => w.id);
+  const SAVES = [
+    ['No saves at all', 'A new device: he is asked for a name, then crosses.', () => { localStorage.removeItem(OLD); return null; }],
+    ['The crossing, from a November save', 'Writes a sample November save with 14 things owned. He packs three.', () => {
+      localStorage.setItem(OLD, JSON.stringify({ version: 1, hero: { name: 'גילעד', skin: 'map' }, loot: { owned: ['mp-hat-helm', 'mp-hat-crown', 'mp-pal-horse', 'mp-pal-dog', 'mp-pal-fox', 'mp-pal-lion', 'aura-ember', 'aura-gold', 'road-lava', 'conf-stars', 'conf-gold', 'ding-bell', 'ding-laser', 'ding-coin'], worn: {} } }));
+      return null; }],
+    ['Just crossed', 'Home screen before the first dive.', () => base({ welcomed: false })],
+    ['Day 2', 'Five words met yesterday; five new today.', () => played(1, ids(1).slice(0, 5), 2, 1)],
+    ['Day 4: the caves', 'List 1 met, list 2 opening; enough cards due for the two caves.', () => played(3, ids(1), (i, k) => 1 + (i % 2), 1)],
+    ['List 1 one recall from done', 'Every list 1 card is in Box 2 and due: the meaning cards are picked from four, and the beacon lights at the end.', () => played(5, ids(1), 2, 1)],
+    ['Old words in rotation', 'List 1 done and in Boxes 4 to 6, list 2 in play.', () => { const s = played(12, ids(1).concat(ids(2)), (i) => (i < 10 ? 4 + (i % 3) : 2), 14); s.lists[1] = { doneOn: ago(5) }; Object.keys(s.cards).forEach((c, i) => { if (i >= 20) { s.cards[c].last = 11; s.cards[c].up = ago(1); } }); return s; }],
+  ];
+  const list = document.getElementById('list');
+  if (!local) list.textContent = 'Not on a local address: nothing to do here.';
+  else SAVES.forEach(([name, note, make]) => {
+    const b = document.createElement('button'); b.innerHTML = `<b>${name}</b><br><small>${note}</small>`;
+    b.onclick = () => { const s = make(); if (s) localStorage.setItem(KEY, JSON.stringify(s)); else localStorage.removeItem(KEY); location.href = './'; };
+    list.appendChild(b);
+  });
+</script>
+</body>
+</html>

@@ -138,12 +138,12 @@
   document.querySelectorAll('[data-preset]').forEach(b => b.addEventListener('click', () => {
     if (isReal(existing()) && !confirm('בכתובת הזאת שמור משחק שאינו משחק בדיקה. להחליף אותו במשחק בדיקה? ההתקדמות שבו תימחק.')) return;
     localStorage.setItem(KEY, JSON.stringify(build(PRESETS[b.dataset.preset], document.getElementById('skin').value)));
-    location.href = './';
+    location.href = 'november.html';
   }));
   document.getElementById('clear').addEventListener('click', () => {
     if (isReal(existing())) { alert('המשחק ששמור כאן אינו משחק בדיקה, ולכן הדף הזה לא מוחק אותו.'); return; }
     localStorage.removeItem(KEY);
-    location.href = './';
+    location.href = 'november.html';
   });
 })();
 </script>

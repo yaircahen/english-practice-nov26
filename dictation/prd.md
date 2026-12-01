@@ -1,6 +1,6 @@
 # Dictation season: PRD
 
-Draft 4, 1 Dec 2026. Status: for the owner's review. Nothing is built yet.
+Version 1, 1 Dec 2026. Agreed by the owner. M1 is built (§11); M2 to M4 are not.
 
 This is the plan for the weekly dictations of December 2026 and January 2027. The November
 journey is finished and retired: he no longer sees it. `../prd.md` stays as the record of the
@@ -99,7 +99,7 @@ sitting, after the other new words.
 
 | Card | He gets | He does | Why |
 |---|---|---|---|
-| Spell | Hears the word (he can replay it) | Types it | The dictation's first half |
+| Spell | Hears the word (he can replay it) | Types it. The screen does not show how many letters it has. | The dictation's first half |
 | Meaning | Hears and sees the word | Says the Hebrew to himself, turns the card, and marks whether he had it | The dictation's second half |
 
 - **Meaning is recalled, not recognised.** The dictation asks him to produce the Hebrew, and
@@ -142,8 +142,9 @@ A sitting is one dive: down, through the caves, and back up.
 
 1. **Going down.** Up to five new words, each through the intro ladder.
 2. **The caves.** The cards that are due. Lists not yet done come first, the nearest dictation
-   first; inside a list, the highest box first. When eight or more of these cards are due,
-   they are dealt into two caves and he chooses which to enter first.
+   first; inside a list, the highest box first. When eight or more cards of the nearest
+   list are due, its words are dealt into two caves and he chooses which to enter first. A
+   word's two cards share a cave, spelling first.
 3. **On the way up.** The due cards of lists already done, then the misses again.
 
 His choice is the order of the caves, never which words are in them: the boxes decide what is
@@ -359,7 +360,7 @@ are "she" in Hebrew. Every line is about the words or the sea, never about him.
 | Ready | פנס. {word} כבר לא יכולה להתחבא. |
 | The top box | זוהר. היא מאירה לבד עכשיו. |
 | A word that keeps slipping | המילה הזאת ערמומית. מגיע לה טריק משלך. |
-| Surfacing | עולים. ביומן: {n} מילים דולקות בשונית. |
+| Surfacing | עולים. היום נמצאו {n} מילים חדשות. ביומן: {n} מילים דולקות. |
 | A beacon | המשואה של שונית האלמוגים דולקת. רואים אותה עד למעלה. |
 | No more today | הצוללת נחה עד מחר. המילים מתאמנות בינתיים בלהתחבא. זה לא יעזור להן. |
 | Sunday | היום הצלילה הגדולה. כשתחזור, ספר ליומן. |
@@ -432,7 +433,7 @@ Test-facing work first. Each milestone is a pull request; the owner publishes.
 
 | | What | When |
 |---|---|---|
-| M1 | The front door and the crossing (§6.1), with the new domain's name, colours and box names. The screen loop: intro ladder, the two cards, the six boxes, the sitting with its cap, the miss, the reveal, the dive with its caves, the game's keyboard, speech, the save, lists 1 and 2 with syllables, traps, sentences and hiding places, the test page. **List 1 opens the day this is published.** | As soon as this plan is agreed |
+| M1 | The front door and the crossing (§6.1), with the new domain's name, colours and box names. The screen loop: intro ladder, the two cards, the six boxes, the sitting with its cap, the miss, the reveal, the dive with its caves, the game's keyboard, speech, the save, lists 1 and 2 with syllables, traps, sentences and hiding places, the test page. **List 1 opens the day this is published.** | **Built, 1 Dec.** Before he plays, check the Hebrew of §3 and the voice on his iPad. |
 | M2 | Paper: the four pages and the parent's pages for lists 1 and 2, the done-on-screen gate, beacons, the logbook, story parts 1 and 2, seals, the Sunday entry, the parent's screen, memory tricks. | Before list 1 is done on screen, about 8 Dec |
 | M3 | The domain's map, flags, the new mystery box pool and the streak, lists 3 to 5 with their sentences, hiding places, paper and story parts, free practice. | Before 21 Dec |
 | M4 | The model rerun on his own numbers; the gaps or the gate adjusted if they need it; the 3 Jan decision. | When a week of sittings exists |
