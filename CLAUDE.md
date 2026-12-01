@@ -6,6 +6,7 @@ A game for one child (Gilad) to prepare for an English test on 22 Nov 2026 (Hey!
 - `prd.md` is v4.1 (19 Nov) and the source of truth. Its §12, row M5, says what of v4.1 is built and what is not; `README.md` has a section per version with the details. Build from it. `archive/prd-v3.md` is history only.
 - Before any design or study-plan work, read `actionable-gamification-reference.md` (Octalysis) and `leitner-system-reference.md` (Leitner). Do not re-derive the frameworks.
 - `README.md` covers how to run and deploy.
+- **The dictation season (Dec 2026 to Jan 2027)** is a separate, smaller game in `dictation/`, set in a new domain (a deep-sea expedition). `dictation/prd.md` is its source of truth, and its §11 says what is built; `dictation/model.py` is the schedule model behind its §5. The November journey is retired and he no longer sees it: the site's `index.html` now only redirects to `dictation/`, and the November game is at `november.html`, for a parent. Everything below about `prd.md`, `app.js` and `test.html` is about the November game.
 
 ## Rules that matter
 - **Kid-facing copy never mentions his level or any weakness.** That covers app strings and scripts a parent reads aloud. Nothing about getting stuck, being slow, improving, or "soon you'll be able to". Even a before/after frame judges the "before". The posture is that the words are the ones to conquer: they are nervous or hiding, and he is coming for them. Humor targets the words, never him.
@@ -37,3 +38,11 @@ A game for one child (Gilad) to prepare for an English test on 22 Nov 2026 (Hey!
 - ECB's audio host is usually not reachable from a cloud sandbox. Stub `**/*.mp3` with a short WAV to test the recording player, and abort the route to test the fallback dialogue.
 - Screenshots can lag one frame behind a script that just changed the screen. Wait, or take a second one.
 - Progress is tied to the page's origin. A new address means a fresh save.
+
+## The dictation season (`dictation/`)
+- Preview as above, then open `http://localhost:8765/` (it redirects) or `dictation/test.html` for sample saves: no saves, the crossing from a November save, day 2, the caves, a list one recall from done, old words in rotation. Bump the `?v=` stamps in `dictation/index.html` after an edit.
+- Its save is `hey1-dictation-v1`. It reads the November save (`hey1-game-v1`) once, at the crossing, and never writes it.
+- `window.__dive`: `S` (the save), `ses` (the screen now: `view`, `wid`, `n` for the intro step, `input`), `ACT` (every button's action, e.g. `ACT.dive()`, `ACT.commit()`, `ACT.next()`, `ACT.cave('A')`, `ACT.opt(wordId)`), `press(letter)` to type, `dueCards()`, `day()`, `settle(cardId, ok)`. `__dive.nextDay()` moves every date in the save one day back and reloads it. Patch `__dive.Audio.speak` to silence speech.
+- A sitting is worked out from the save at every step (`step()` in `dictation/app.js`), so a reload mid-dive carries on. Views: `cross`, `pack`, `sure`, `under`, `name`, `home`, `intro` (steps 1 to 4), `caves`, `spell` (`ses.retry` for the second try), `mean` (`ses.pick` when it is a pick from four), `surface`.
+- Kid-facing copy is `copy` in `dictation/content.js`; the same rules hold: nothing about him, humour at the words.
+

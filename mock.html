@@ -182,7 +182,7 @@
     <button data-play="stop">■</button>
     <span class="sep"></span>
     <button id="print">הדפסה</button>
-    <a id="back" href="index.html" hidden>חזרה למשחק</a>
+    <a id="back" href="november.html" hidden>חזרה למשחק</a>
     <span class="status" id="status"></span>
   </div>
   <main id="test"></main>
@@ -537,7 +537,7 @@
       else if (b.id === 'print') { Say.stop(); status(''); window.print(); }
     });
     // Opened from the game on the home screen there is no browser around the page, so it needs its own way back.
-    // In a browser the link stays hidden: there, index.html would be a different save (the home-screen game keeps its own).
+    // In a browser the link stays hidden: there, november.html would be a different save (the home-screen game keeps its own).
     if (navigator.standalone === true || (window.matchMedia && matchMedia('(display-mode: standalone)').matches)) document.getElementById('back').hidden = false;
     window.__mock = { play, Say, setView, P, SEC, TOTAL };
   })();

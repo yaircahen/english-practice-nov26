@@ -6,7 +6,9 @@ Design: `prd.md`. Static web app, no build step, no backend.
 
 | File | What |
 |---|---|
-| `index.html` | the page shell (now `3.5.2`); bumps `?v=` on every milestone so iPad caches refresh (M2 = `2.1.0`, M3's test-facing half = `3.0.1`, joined with the same-day parent session and the reachable ⭐ of `2.3.0` = `3.1.0`) |
+| `index.html` | since 1 Dec, the front door: it only redirects to `dictation/` |
+| `dictation/` | the dictation season (Dec 2026 to Jan 2027): its own `index.html`, `app.js`, `content.js`, `styles.css`, `test.html`, the plan in `prd.md` and the schedule model in `model.py` |
+| `november.html` | the November game's page shell, for a parent; he no longer sees it (now `3.5.2`); bumps `?v=` on every milestone so iPad caches refresh (M2 = `2.1.0`, M3's test-facing half = `3.0.1`, joined with the same-day parent session and the reachable ⭐ of `2.3.0` = `3.1.0`) |
 | `styles.css` | reading-friendly styles |
 | `content.js` | the 50 words, lands, skins, Leitner intervals; from M2 also the grammar units, same/different cards, writing lists, stories and the tap-for-Hebrew glossary; from 2.1.0 the loot catalogue, the reading-minute sentences and `copy`, the table of every line the kid reads; from 3.0.0 the bonus land, the word-bank sets, the sentence halves, the listen-and-pick cards and the listening questions (data only) |
 | `app.js` | engine, session loop, screens, coach screen; from M2 also the grammar cards, the writing track and the story track; from 2.1.0 the mystery box and wardrobe, streak freeze, brag card, reading minute and letter-tile cards; from 3.0.0 the mid-boss, the sets, the listening player and the two-sitting quest |
@@ -16,6 +18,15 @@ Design: `prd.md`. Static web app, no build step, no backend.
 | `archive/prd-v3.md` | the previous version of the design, kept as written for the record |
 | `.claude/launch.json` | local dev server definition (uses the venv) |
 | `.venv/` | Python venv; only used for the local static server |
+
+## The dictation season (1 Dec)
+
+The November journey is retired. The site's address now opens a new, smaller game in `dictation/`,
+for the five weekly dictations of December and January: a deep-sea expedition. `dictation/prd.md`
+is its plan and says what is built. Publishing works as before, from the root of `main`: the icon
+on his home screen opens the new game, and on first open he chooses three things to bring from the
+old one. His November save is read once for that and is never changed. The November game is still
+at `november.html`.
 
 ## Run locally (Mac)
 
