@@ -1,18 +1,20 @@
 # Dictation season: PRD
 
-Draft 1, 1 Dec 2026. Status: for the owner's review. Nothing is built yet.
+Draft 2, 1 Dec 2026. Status: for the owner's review. Nothing is built yet.
 
-This is the plan for the weekly dictations of December 2026 and January 2027. It lives beside
-the November game and replaces nothing in it. `../prd.md` stays the source of truth for the
-November game; where the two disagree about the season, this file wins.
+This is the plan for the weekly dictations of December 2026 and January 2027. The November
+journey is finished and retired: he no longer sees it. `../prd.md` stays as the record of the
+November game; this file is the source of truth for what he plays now.
 
 ## 0. Summary
 
 Gilad has five dictations of ten words each between 13 Dec and 24 Jan. The teacher says a word
 in English; he writes it in English and writes its Hebrew meaning.
 
-The season is a second, smaller game in this repo, in `dictation/`. It does one thing: it takes
-each word from new to spelled from memory, on screen, with the same Leitner rules as November.
+The season is a new, smaller game in this repo, in `dictation/`, set in a **new domain**. He
+leaves the November world behind and chooses a few things to take with him (§6.1). The game
+does one thing: it takes each word from new to spelled from memory, on screen, with the same
+Leitner rules as November.
 When a list is done on screen, and only then, it moves to paper: three or four short dictations
 at the table in the teacher's format. Paper and screen stay separate, and paper never changes
 anything in the game except opening a seal.
@@ -29,6 +31,7 @@ their week, and list 1 is the tight one: every day the first sitting slips costs
 | Rhythm | Twelve days to one date | A list a week, with old lists kept warm |
 | Input | Tiles and choices, no keyboard | Typed letters, on the game's own keyboard |
 | Paper | Printed tests, its own sitting | Printed dictations, only after the screen work is done |
+| World | Three skins, one map | One new domain. The old world is not shown again |
 
 November's result was 92. The points lost were on the negative of *to be*, which the game
 held as cards but he met too rarely. That matters here only for the 3 Jan test (§10, Q6).
@@ -42,7 +45,7 @@ held as cards but he met too rarely. That matters here only for the 3 Jan test (
 4. He opens it without being asked. The pull is the game itself, with no new prizes.
 
 Not in this plan: grammar, reading comprehension, and preparation for the 3 Jan test, whose
-content is not known yet. The November game stays as it is and stays playable.
+content is not known yet. The November game's files stay in the repo, out of his sight (§8).
 
 ## 3. Calendar and words
 
@@ -225,16 +228,44 @@ adds no new prize and no new currency.
 | Drive | In the season | Guardrail |
 |---|---|---|
 | Meaning | The same posture as November: the words are hiding and he is coming for them. To spell a word is to know its true name; the trap letters are where it hides. | Copy never mentions his level, his pace or a weakness |
-| Progress | A ladder per word (the box names of his skin), a territory per list, a flag when a list is done on screen | Progress only from recall after a gap |
+| Progress | A ladder per word (the domain's six box names), a territory per list, a flag when a list is done on screen | Progress only from recall after a gap |
 | Creativity | Building from tiles; his own memory tricks (§4.7) | Real choices only |
-| Ownership | His hero, his pets and his collection come with him (§8). Each list's words join the shelf. | The November save is read, never written |
+| Ownership | He chooses a few things to bring from the old world (§6.1). Each list's words join a new shelf. | The choice is real: what he leaves is not shown again |
 | Social | The parent is the dictation voice on paper. Once per list they swap (P3). | Never compare him to classmates |
 | Scarcity | One sitting a day. Lists 3 to 5 can be seen on the map before they open. | The cap protects the spacing |
-| Curiosity | The mystery box after a finished sitting, as in November. A territory done on screen gives a sure rare drop. | Loot never touches a card |
+| Curiosity | A new world to uncover. The mystery box after a finished sitting, with a pool of things that exist only here. A territory done on screen gives a sure rare drop. | Loot never touches a card |
 | Loss | A streak with one free freeze a week. A miss is one box down. | No lives, no timers |
 
-**Territories, seals and the boss.** Each list is a territory in a new region of his skin's
-map. Done on screen raises its flag. Each paper sitting ends with a secret phrase from the
+### 6.1 The crossing
+
+The first time he opens the game after it is published, he does not land in the November
+world. He gets one scene, once:
+
+1. **The old journey is complete.** One screen says so, as a fact about the world: its words
+   are conquered. Nothing about how he did.
+2. **He packs.** He sees everything he owns there (hats, companions, auras, confetti, sounds,
+   frames) and chooses **three** to take. His hero's name comes with him and is not one of the
+   three.
+3. **He is asked once if he is sure,** and then he crosses. The choice cannot be changed.
+
+After that the November world is not shown again: no map, no shelf, no way back in from his
+screens.
+
+Why it is built this way:
+
+- **A real choice.** He owns far more than three things, so every pick costs another. The
+  reference calls this a meaningful choice, and it is what makes the three things his.
+- **What he brings is rare here.** The new domain's mystery box holds only new things. The
+  three from the old world cannot be found here, and they are marked as coming from there.
+- **He is a new player again.** A new world brings back the curiosity of the first days, which
+  loot alone would not do for a second season.
+- **An honest early win.** `call` is on list 1 and was one of November's fifty words.
+
+If the device has no November save, the scene is skipped and he starts with a starter set.
+
+### 6.2 Territories, seals and the boss
+
+Each list is a territory in the new domain. Done on screen raises its flag. Each paper sitting ends with a secret phrase from the
 parent's page, which opens one of the territory's seals, as in November. The Sunday dictation
 is the boss, and it happens at school: the game has no boss fight of its own.
 
@@ -251,8 +282,8 @@ no read-aloud, after the cards.
   the screen.
 - **Calm feedback.** A right answer moves on quietly. The fuss is kept for a word reaching the
   top box and for a flag.
-- **His skin.** Colours, box names and icons come from the skin he chose in November. No cream
-  cards and pill buttons.
+- **The new domain's look.** One world with its own colours, box names and icons, not one of
+  November's three skins (§10, Q10). No cream cards and pill buttons.
 - **Reading-friendly type**, as in `../prd.md` §9.1: wide open letters, generous spacing, no
   italics and no capitals-only text.
 - **Hebrew interface, English words.** The interface runs right to left; every English word and
@@ -263,12 +294,13 @@ no read-aloud, after the cards.
 
 - **Where it lives.** `dictation/` in this repo: its own `index.html`, `app.js`, `content.js`,
   `styles.css`, and `paper.html` with `papers.js`. Vanilla JS, no build step, as before. The
-  pieces it needs from November (speech, the box arithmetic, the skin's look) are copied in.
-  No November file is changed, except one link on November's home screen that opens the season
-  (§10, Q9).
-- **Same address, new save.** The season is published on the same site, so it can read the
-  November save (`hey1-game-v1`) for his hero's name, skin, worn items and collection. It never
-  writes to it. Its own save is a new key.
+  pieces it needs from November (speech, the box arithmetic) are copied in.
+- **The front door.** The site's address, and so the icon on his home screen, opens the season.
+  The November game moves to an address only a parent knows and is linked from nowhere he can
+  reach. Its code and his save are otherwise left alone.
+- **Same address, new save.** The season reads the November save (`hey1-game-v1`) once, at the
+  crossing, to show what he owns and to copy his name and his three things. It never writes to
+  it and does not read it again. Its own save is a new key.
 - **Audio.** The device's English voice, as in November, with the same slowed rate.
 - **Parent's screen.** What is due, which words keep slipping, the memory tricks, and a place
   to note Sunday's real result. Solo comes first, as in November.
@@ -299,7 +331,9 @@ Each has a recommendation, which stands unless the owner says otherwise.
 | Q6 | What is on the 3 Jan test? | Unknown. When the teacher says, decide then. If it is a unit test, the first thing to add is practice on the negative of *to be*. |
 | Q7 | Can the owner export his November save? | If yes, the model's guesses are replaced before list 2 opens. |
 | Q8 | Does he play every day, Saturdays included? | The model assumes six sittings a week. Fewer than that, and list 1 and 2 need the Q1 rule. |
-| Q9 | How does he get in: a link from November's home screen, or a second home-screen icon? | The link. One icon is easier for him. |
+| Q9 | How many things does he take, and may he take any kind? | Three, of any kind he owns. Fewer than that and the companions crowd out everything else. |
+| Q10 | **What is the new domain?** This must be settled before M1, because the crossing is the first thing he sees. | One world, chosen by the owner, who knows what he likes now. It needs a name, a hero title, six box names and five territories, and it must fit the posture: the words hide and he comes for them. Three candidates: a deep-sea expedition (words hide in the dark, five depths), a vault-breaker (each word is a lock and its letters are the code), a night museum (words slip out of the exhibits after closing). |
+| Q11 | If the 3 Jan test needs November's grammar practice, how does he reach it? | Decide with Q6. The likely answer is to bring that practice into the new domain, not to reopen the old world. |
 
 ## 11. Build plan
 
@@ -307,7 +341,7 @@ Test-facing work first. Each milestone is a pull request; the owner publishes.
 
 | | What | When |
 |---|---|---|
-| M1 | The screen loop: intro ladder, the two cards, the six boxes, the sitting with its cap, the game's keyboard, speech, his skin's colours, the save, lists 1 and 2 with syllables and traps, the test page. **List 1 opens the day this is published.** | As soon as this plan is agreed |
+| M1 | The front door and the crossing (§6.1), with the new domain's name, colours and box names. The screen loop: intro ladder, the two cards, the six boxes, the sitting with its cap, the game's keyboard, speech, the save, lists 1 and 2 with syllables and traps, the test page. **List 1 opens the day this is published.** | As soon as this plan and Q10 are agreed |
 | M2 | Paper: the four pages and the parent's pages for lists 1 and 2, the done-on-screen gate, seals, the parent's screen, memory tricks. | Before list 1 is done on screen, about 8 Dec |
-| M3 | The region on the map, flags, the mystery box and streak, the hero and collection from November, lists 3 to 5 and their paper, free practice, the story if agreed. | Before 21 Dec |
+| M3 | The domain's map, flags, the new mystery box pool and the streak, lists 3 to 5 and their paper, free practice, the story if agreed. | Before 21 Dec |
 | M4 | The model rerun on his own numbers; the gaps or the gate adjusted if they need it; the 3 Jan decision. | When a week of sittings exists |

@@ -6,7 +6,7 @@ A game for one child (Gilad) to prepare for an English test on 22 Nov 2026 (Hey!
 - `prd.md` is v4.1 (19 Nov) and the source of truth. Its §12, row M5, says what of v4.1 is built and what is not; `README.md` has a section per version with the details. Build from it. `archive/prd-v3.md` is history only.
 - Before any design or study-plan work, read `actionable-gamification-reference.md` (Octalysis) and `leitner-system-reference.md` (Leitner). Do not re-derive the frameworks.
 - `README.md` covers how to run and deploy.
-- **The dictation season (Dec 2026 to Jan 2027)** is a separate, smaller game in `dictation/`. Its plan is `dictation/prd.md` (a draft until the owner agrees to it); `dictation/model.py` is the schedule model behind its §5. It changes nothing in the November game.
+- **The dictation season (Dec 2026 to Jan 2027)** is a separate, smaller game in `dictation/`. Its plan is `dictation/prd.md` (a draft until the owner agrees to it); `dictation/model.py` is the schedule model behind its §5. The November journey is retired: he no longer sees it, and the season is set in a new domain.
 
 ## Rules that matter
 - **Kid-facing copy never mentions his level or any weakness.** That covers app strings and scripts a parent reads aloud. Nothing about getting stuck, being slow, improving, or "soon you'll be able to". Even a before/after frame judges the "before". The posture is that the words are the ones to conquer: they are nervous or hiding, and he is coming for them. Humor targets the words, never him.
