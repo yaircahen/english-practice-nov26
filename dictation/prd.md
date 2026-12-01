@@ -1,6 +1,6 @@
 # Dictation season: PRD
 
-Draft 3, 1 Dec 2026. Status: for the owner's review. Nothing is built yet.
+Draft 4, 1 Dec 2026. Status: for the owner's review. Nothing is built yet.
 
 This is the plan for the weekly dictations of December 2026 and January 2027. The November
 journey is finished and retired: he no longer sees it. `../prd.md` stays as the record of the
@@ -14,7 +14,8 @@ in English; he writes it in English and writes its Hebrew meaning.
 The season is a new, smaller game in this repo, in `dictation/`, set in a **new domain, a deep-sea expedition** (§6.3). He
 leaves the November world behind and chooses a few things to take with him (§6.1). The game
 does one thing: it takes each word from new to spelled from memory, on screen, with the same
-Leitner rules as November.
+Leitner rules as November. A sitting is a dive, and spelling a word right lights it up and shows
+what was hiding it (§6.2).
 When a list is done on screen, and only then, it moves to paper: three or four short dictations
 at the table in the teacher's format. Paper and screen stay separate, and paper never changes
 anything in the game except opening a seal.
@@ -85,7 +86,8 @@ words (`bath` + `room`). Eleven of the fifty are built that way.
 A word's first meeting is four steps, once, about 75 seconds. Help drops at each step. These
 steps are teaching and move no box.
 
-1. **Meet.** He sees and hears the word, with its Hebrew, its syllables and its trap lit up.
+1. **Meet.** He sees and hears the word, with its Hebrew, its syllables, its trap lit up, and
+   one short sentence of our own that uses it.
 2. **Build.** He puts it together from syllable tiles (letter tiles for a one-syllable word).
 3. **Fill the trap.** The word is shown with the trap letters missing. He types them.
 4. **Look, hide, type.** The word is shown, then hidden, and he types all of it.
@@ -98,11 +100,15 @@ sitting, after the other new words.
 | Card | He gets | He does | Why |
 |---|---|---|---|
 | Spell | Hears the word (he can replay it) | Types it | The dictation's first half |
-| Meaning | Hears and sees the word | Picks the Hebrew from four | The dictation's second half |
+| Meaning | Hears and sees the word | Says the Hebrew to himself, turns the card, and marks whether he had it | The dictation's second half |
 
-- The four Hebrew choices come from the same list, so they are all plausible.
-- Hebrew is picked on screen and written by hand on paper. Typing Hebrew would mean changing
-  keyboards inside one word.
+- **Meaning is recalled, not recognised.** The dictation asks him to produce the Hebrew, and
+  picking one of four from a ten-word list soon becomes elimination.
+- **One guard on his own marking.** The recall that would lift a meaning card into Box 3 is
+  always a pick from four, with choices from the same list. So "ready" never rests on his own
+  marking alone.
+- Hebrew is said or picked on screen and written by hand on paper. Typing Hebrew would mean
+  changing keyboards inside one word.
 - A third card (Hebrew → type the English) was weighed and left out: the dictation does not ask
   for it and it does not fit the ten minutes.
 
@@ -115,8 +121,12 @@ November's rules, unchanged:
 - Wrong: the card goes **down one box**. He meets it again at the end of the same sitting, with
   the trap letters given, and that second try moves nothing.
 - **Marking is strict.** One wrong letter is a miss. Capitals do not count; the space in a
-  two-word item (`kind of`) does. The feedback shows his letters under the word's and marks the
-  spot.
+  two-word item (`kind of`) does.
+- **Nothing is marked until he commits the whole word.** No letter shows right or wrong while
+  he types, or the screen would be spelling with him.
+- **A miss shows how close it was.** The letters he got right light up and stay lit; the wrong
+  spot stays dark, with the right letter shown in it. Then the word slips back into the
+  shadows. Six lit letters of seven is what he sees.
 - Free practice never moves a card, so a box always means "recalled after a gap".
 
 Two additions for a season that runs eight weeks:
@@ -128,10 +138,16 @@ Two additions for a season that runs eight weeks:
 
 ### 4.4 A sitting on screen
 
-1. Up to five new words, each through the intro ladder.
-2. The cards that are due. Lists not yet done come first, the nearest dictation first; inside
-   a list, the highest box first.
-3. The misses again.
+A sitting is one dive: down, through the caves, and back up.
+
+1. **Going down.** Up to five new words, each through the intro ladder.
+2. **The caves.** The cards that are due. Lists not yet done come first, the nearest dictation
+   first; inside a list, the highest box first. When eight or more of these cards are due,
+   they are dealt into two caves and he chooses which to enter first.
+3. **On the way up.** The due cards of lists already done, then the misses again.
+
+His choice is the order of the caves, never which words are in them: the boxes decide what is
+due. The dive's framing lives in the moments between cards and adds no screens of its own.
 
 A sitting takes no new card after ten minutes. Cards left over stay due and come first
 tomorrow. There is one sitting a day, he does it alone, and nothing in it is timed or shows a
@@ -190,6 +206,7 @@ of §3. Run it with `python3 dictation/model.py`.
 - The chance he types a word right: 70% in Boxes 1 and 2, then 80%, 88%, 92%, 95%. For
   the meaning card: 80% rising to 98%. **These are guesses** (§5.3).
 - Paper is left out. It moves no box, so whatever it adds comes on top.
+- The meaning card is costed as a quick card whether he marks it himself or picks from four.
 
 ### 5.2 What it shows
 
@@ -228,12 +245,12 @@ adds no new prize and no new currency.
 | Drive | In the season | Guardrail |
 |---|---|---|
 | Meaning | The same posture as November: the words are hiding and he is coming for them. Down here they hide in the dark, and each letter he gets right lights one up; the trap letters are the part still in shadow. | Copy never mentions his level, his pace or a weakness |
-| Progress | A ladder per word (the domain's six box names), a territory per list, a flag when a list is done on screen | Progress only from recall after a gap |
-| Creativity | Building from tiles; his own memory tricks (§4.7) | Real choices only |
+| Progress | A word's light grows through six names; a logbook of fifty hiding places fills in; a beacon is lit when a list is done on screen | Progress only from recall after a gap |
+| Creativity | Building from tiles; which cave first (§4.4); his own memory tricks (§4.7) | Real choices only: a choice never changes what is due |
 | Ownership | He chooses a few things to bring from the old world (§6.1). Each list's words join a new shelf. | The choice is real: what he leaves is not shown again |
 | Social | The parent is the dictation voice on paper. Once per list they swap (P3). | Never compare him to classmates |
 | Scarcity | One sitting a day. Lists 3 to 5 can be seen on the map before they open. | The cap protects the spacing |
-| Curiosity | A new world to uncover. The mystery box after a finished sitting, with a pool of things that exist only here. A territory done on screen gives a sure rare drop. | Loot never touches a card |
+| Curiosity | Who is hiding each word (§6.2); the next part of the story (§6.2); a new world to uncover. The mystery box after a finished sitting, with a pool of things that exist only here. | Loot never touches a card |
 | Loss | A streak with one free freeze a week, kept as the expedition's logbook. A miss is one box down. | No lives, no timers, and no air gauge: nothing in the sea runs out |
 
 ### 6.1 The crossing
@@ -263,15 +280,27 @@ Why it is built this way:
 
 If the device has no November save, the scene is skipped and he starts with a starter set.
 
-### 6.2 Territories, seals and the boss
+### 6.2 What the sea gives back
 
-Each list is a territory in the new domain. Done on screen raises its flag. Each paper sitting ends with a secret phrase from the
-parent's page, which opens one of the territory's seals, as in November. The Sunday dictation
-is the boss, and it happens at school: the game has no boss fight of its own.
+Two rules hold for everything here. Decoration never costs minutes: a sitting stays about six
+minutes of cards. And everything is earned by recall after a gap, never by turning up.
 
-**Proposed, not yet agreed (§10, Q5):** one story in his world, told in five parts, each using
-that list's words and ending on a cliffhanger. It would be read one paragraph at a time, with
-no read-aloud, after the cards.
+- **Typing is the reveal.** On a spell card the word is a dark shape. When he commits a word
+  and it is right, its letters light up one after another and the thing that was hiding it
+  shows itself: a fish too small to hide anything, a shell that keeps opening.
+- **The logbook.** Each of the fifty words has its own hiding place. It is drawn into his
+  logbook when the word first reaches Box 3 (lantern), and it glows there at Box 6.
+- **Beacons.** Each list is a depth. Done on screen lights that depth's beacon.
+- **The story.** One story of the expedition in five parts, one per depth, written by us with
+  that list's words. A part opens when its beacon is lit and ends on a cliffhanger. He reads
+  it one paragraph at a time, with no read-aloud, and can read it again. It is no part of the
+  daily sitting, so it costs the cards nothing. Lists 3 to 5 are done on screen between
+  21 Dec and early January, so that stretch gets three beacons and three parts.
+- **Seals.** Each paper sitting ends with a secret phrase from the parent's page, which opens
+  one of that depth's seals, as in November.
+- **The big dive.** The Sunday dictation is the boss, and it happens at school. The game has no
+  boss fight of its own. When he is back, he tells the logbook the dive happened, and the
+  depth's beacon turns gold. The game asks for no score and shows none.
 
 ### 6.3 The domain: the deep-sea expedition
 
@@ -304,15 +333,47 @@ there and hide in the dark. His light finds them.
 - **New things to find.** Sea creatures as companions, diving gear, fittings for the
   submarine, new sounds and confetti.
 
+### 6.4 His lines
+
+A first draft of what he reads, so the voice can be judged before anything is built. The words
+are "she" in Hebrew. Every line is about the words or the sea, never about him.
+
+| Moment | Line |
+|---|---|
+| The crossing opens | העולם הישן שקט עכשיו. כל מילה שם כבר יודעת מי אתה. |
+| Packing | בצוללת יש מקום לשלושה דברים. מה בא איתך? |
+| Are you sure | בטוח? מה שנשאר, נשאר שם. |
+| Going under | הצוללת יורדת. מלמעלה כבר לא רואים אותנו. |
+| Arriving | קברניט {name}, ברוך הבא למעמקים. המילים כאן לא רגילות לאורחים. |
+| A new word | משהו זז שם בחושך. זאת {word}. |
+| Its trap | כאן היא מתחבאת, באותיות האלה. עכשיו זה כבר לא סוד. |
+| Two caves | שתי מערות לפנינו. לאיזו נכנסים קודם? |
+| A spell card | הקשב. מי מתחבאת שם? |
+| Right | כל האותיות דולקות. הדג שהסתיר אותה מעמיד פנים שהוא לא קשור. |
+| A miss | כמעט כולה דולקת. אות אחת נשארה בחושך. |
+| After a miss | היא חמקה חזרה לצל. היא עוד תעבור כאן. |
+| The same word again | היא שוב כאן. המקום שבו היא מתחבאת מסומן. |
+| A meaning card | מה היא אומרת בעברית? תגיד לעצמך, ואז הפוך. |
+| Marking a meaning card | ידעתי · חמקה לי |
+| Up a box | {word} עלתה מניצוץ לפנס. |
+| Ready | פנס. {word} כבר לא יכולה להתחבא. |
+| The top box | זוהר. היא מאירה לבד עכשיו. |
+| A word that keeps slipping | המילה הזאת ערמומית. מגיע לה טריק משלך. |
+| Surfacing | עולים. ביומן: {n} מילים דולקות בשונית. |
+| A beacon | המשואה של שונית האלמוגים דולקת. רואים אותה עד למעלה. |
+| No more today | הצוללת נחה עד מחר. המילים מתאמנות בינתיים בלהתחבא. זה לא יעזור להן. |
+| Sunday | היום הצלילה הגדולה. כשתחזור, ספר ליומן. |
+| Something he brought | מהעולם הישן. כאלה אין כאן. |
+
 ## 7. Screen and paper design
 
 - **The game's own keyboard.** The letters are drawn by the game, in the usual keyboard layout,
   with a space and a delete key. The iPad keyboard would offer corrections and word
   suggestions, which would spell for him, and it covers half the screen.
-- **One word at a time.** A slot per letter, the listen button always in reach, nothing else on
-  the screen.
-- **Calm feedback.** A right answer moves on quietly. The fuss is kept for a word reaching the
-  top box and for a flag.
+- **One word at a time.** A dark shape with a slot per letter, the listen button always in
+  reach, nothing else on the screen.
+- **Short feedback.** The reveal on a right answer takes a second or two and he can tap through
+  it. The bigger moments are kept for a word reaching lantern or glow, and for a beacon.
 - **The domain's look** is §6.3: one world, not one of November's three skins. No cream cards
   and pill buttons.
 - **Reading-friendly type**, as in `../prd.md` §9.1: wide open letters, generous spacing, no
@@ -334,7 +395,7 @@ there and hide in the dark. His light finds them.
   it and does not read it again. Its own save is a new key.
 - **Audio.** The device's English voice, as in November, with the same slowed rate.
 - **Parent's screen.** What is due, which words keep slipping, the memory tricks, and a place
-  to note Sunday's real result. Solo comes first, as in November.
+  to note Sunday's real result, which he never sees. Solo comes first, as in November.
 - **A test page** that seeds sample saves, for local addresses only, as `../test.html` does.
 
 ## 9. Rules carried over
@@ -359,7 +420,7 @@ moved into the text: he takes three things (§6.1), and the domain is the deep s
 | Q2 | Is the Hebrew in §3 right? | The owner checks it before M1. The words with two meanings need the most care: call, clean, fall, work. |
 | Q3 | Should Sunday's real result be in the game? | Only on the parent's screen, as a note. It is the best check of the model. Nothing about it is shown to him. |
 | Q4 | Memory tricks need a parent for a few minutes. Does that fit the week? | Yes, at the start of a paper sitting. |
-| Q5 | The five-part story: in or out, and in which world? | In, at M3, if he still likes Roblox and Minecraft. Out if the sittings run long. |
+| Q5 | Is the voice of §6.4 right for him? | The owner reads the lines, and shows him two or three, before M1 is finished. |
 | Q6 | What is on the 3 Jan test? | Unknown. When the teacher says, decide then. If it is a unit test, the first thing to add is practice on the negative of *to be*. |
 | Q7 | Can the owner export his November save? | If yes, the model's guesses are replaced before list 2 opens. |
 | Q8 | Does he play every day, Saturdays included? | The model assumes six sittings a week. Fewer than that, and list 1 and 2 need the Q1 rule. |
@@ -371,7 +432,7 @@ Test-facing work first. Each milestone is a pull request; the owner publishes.
 
 | | What | When |
 |---|---|---|
-| M1 | The front door and the crossing (§6.1), with the new domain's name, colours and box names. The screen loop: intro ladder, the two cards, the six boxes, the sitting with its cap, the game's keyboard, speech, the save, lists 1 and 2 with syllables and traps, the test page. **List 1 opens the day this is published.** | As soon as this plan is agreed |
-| M2 | Paper: the four pages and the parent's pages for lists 1 and 2, the done-on-screen gate, seals, the parent's screen, memory tricks. | Before list 1 is done on screen, about 8 Dec |
-| M3 | The domain's map, flags, the new mystery box pool and the streak, lists 3 to 5 and their paper, free practice, the story if agreed. | Before 21 Dec |
+| M1 | The front door and the crossing (§6.1), with the new domain's name, colours and box names. The screen loop: intro ladder, the two cards, the six boxes, the sitting with its cap, the miss, the reveal, the dive with its caves, the game's keyboard, speech, the save, lists 1 and 2 with syllables, traps, sentences and hiding places, the test page. **List 1 opens the day this is published.** | As soon as this plan is agreed |
+| M2 | Paper: the four pages and the parent's pages for lists 1 and 2, the done-on-screen gate, beacons, the logbook, story parts 1 and 2, seals, the Sunday entry, the parent's screen, memory tricks. | Before list 1 is done on screen, about 8 Dec |
+| M3 | The domain's map, flags, the new mystery box pool and the streak, lists 3 to 5 with their sentences, hiding places, paper and story parts, free practice. | Before 21 Dec |
 | M4 | The model rerun on his own numbers; the gaps or the gate adjusted if they need it; the 3 Jan decision. | When a week of sittings exists |
