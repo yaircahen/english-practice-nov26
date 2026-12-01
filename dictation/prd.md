@@ -1,6 +1,6 @@
 # Dictation season: PRD
 
-Draft 2, 1 Dec 2026. Status: for the owner's review. Nothing is built yet.
+Draft 3, 1 Dec 2026. Status: for the owner's review. Nothing is built yet.
 
 This is the plan for the weekly dictations of December 2026 and January 2027. The November
 journey is finished and retired: he no longer sees it. `../prd.md` stays as the record of the
@@ -11,7 +11,7 @@ November game; this file is the source of truth for what he plays now.
 Gilad has five dictations of ten words each between 13 Dec and 24 Jan. The teacher says a word
 in English; he writes it in English and writes its Hebrew meaning.
 
-The season is a new, smaller game in this repo, in `dictation/`, set in a **new domain**. He
+The season is a new, smaller game in this repo, in `dictation/`, set in a **new domain, a deep-sea expedition** (§6.3). He
 leaves the November world behind and chooses a few things to take with him (§6.1). The game
 does one thing: it takes each word from new to spelled from memory, on screen, with the same
 Leitner rules as November.
@@ -31,7 +31,7 @@ their week, and list 1 is the tight one: every day the first sitting slips costs
 | Rhythm | Twelve days to one date | A list a week, with old lists kept warm |
 | Input | Tiles and choices, no keyboard | Typed letters, on the game's own keyboard |
 | Paper | Printed tests, its own sitting | Printed dictations, only after the screen work is done |
-| World | Three skins, one map | One new domain. The old world is not shown again |
+| World | Three skins, one map | One new domain, the deep sea. The old world is not shown again |
 
 November's result was 92. The points lost were on the negative of *to be*, which the game
 held as cards but he met too rarely. That matters here only for the 3 Jan test (§10, Q6).
@@ -227,14 +227,14 @@ adds no new prize and no new currency.
 
 | Drive | In the season | Guardrail |
 |---|---|---|
-| Meaning | The same posture as November: the words are hiding and he is coming for them. To spell a word is to know its true name; the trap letters are where it hides. | Copy never mentions his level, his pace or a weakness |
+| Meaning | The same posture as November: the words are hiding and he is coming for them. Down here they hide in the dark, and each letter he gets right lights one up; the trap letters are the part still in shadow. | Copy never mentions his level, his pace or a weakness |
 | Progress | A ladder per word (the domain's six box names), a territory per list, a flag when a list is done on screen | Progress only from recall after a gap |
 | Creativity | Building from tiles; his own memory tricks (§4.7) | Real choices only |
 | Ownership | He chooses a few things to bring from the old world (§6.1). Each list's words join a new shelf. | The choice is real: what he leaves is not shown again |
 | Social | The parent is the dictation voice on paper. Once per list they swap (P3). | Never compare him to classmates |
 | Scarcity | One sitting a day. Lists 3 to 5 can be seen on the map before they open. | The cap protects the spacing |
 | Curiosity | A new world to uncover. The mystery box after a finished sitting, with a pool of things that exist only here. A territory done on screen gives a sure rare drop. | Loot never touches a card |
-| Loss | A streak with one free freeze a week. A miss is one box down. | No lives, no timers |
+| Loss | A streak with one free freeze a week, kept as the expedition's logbook. A miss is one box down. | No lives, no timers, and no air gauge: nothing in the sea runs out |
 
 ### 6.1 The crossing
 
@@ -273,6 +273,37 @@ is the boss, and it happens at school: the game has no boss fight of its own.
 that list's words and ending on a cliffhanger. It would be read one paragraph at a time, with
 no read-aloud, after the cards.
 
+### 6.3 The domain: the deep-sea expedition
+
+Decided 1 Dec. He commands a submarine going down through five depths. The words live down
+there and hide in the dark. His light finds them.
+
+| Piece | In the game | Hebrew (first draft) |
+|---|---|---|
+| The journey | The expedition to the deep | המסע אל המעמקים |
+| His title | Captain of the submarine | קברניט הצוללת |
+| Depth 1, list 1 | The coral reef | שונית האלמוגים |
+| Depth 2, list 2 | The kelp forest | יער האצות |
+| Depth 3, list 3 | The shipwreck. Its list is the rooms and things of a house, so the wreck's cabins hold them. | הספינה הטרופה |
+| Depth 4, list 4 | The sunken city. Its list has the castle, the artist, the rich and the poor. | העיר השקועה |
+| Depth 5, list 5 | The trench | התהום |
+| The six boxes | A word's light grows: shadow, spark, lantern, searchlight, lighthouse, glow. Lantern (Box 3) is "ready". | צל · ניצוץ · פנס · זרקור · מגדלור · זוהר |
+| Done on screen | A beacon is lit at that depth | משואה |
+| A paper sitting's seal | A lock on that depth's chest | חותם |
+| The mystery box | A chest from the seabed | תיבה מקרקעית הים |
+| The Sunday dictation | The big dive. It happens at school. | הצלילה הגדולה |
+| What he brought | His three things ride in the submarine, marked as from the old world | מהעולם הישן |
+
+- **The look.** The world is dark water with glowing things in it. The word he is working on
+  always sits in the lamp's beam: a light panel with dark letters, so the reading-friendly
+  type of §7 holds.
+- **Humour.** The words are bad at hiding: behind a fish that is too small, inside a shell
+  that keeps opening.
+- **No danger to him.** No air running out, no pressure gauge, no creature that chases. The
+  sea is where the words are, and that is all.
+- **New things to find.** Sea creatures as companions, diving gear, fittings for the
+  submarine, new sounds and confetti.
+
 ## 7. Screen and paper design
 
 - **The game's own keyboard.** The letters are drawn by the game, in the usual keyboard layout,
@@ -282,8 +313,8 @@ no read-aloud, after the cards.
   the screen.
 - **Calm feedback.** A right answer moves on quietly. The fuss is kept for a word reaching the
   top box and for a flag.
-- **The new domain's look.** One world with its own colours, box names and icons, not one of
-  November's three skins (§10, Q10). No cream cards and pill buttons.
+- **The domain's look** is §6.3: one world, not one of November's three skins. No cream cards
+  and pill buttons.
 - **Reading-friendly type**, as in `../prd.md` §9.1: wide open letters, generous spacing, no
   italics and no capitals-only text.
 - **Hebrew interface, English words.** The interface runs right to left; every English word and
@@ -319,7 +350,8 @@ All of `../CLAUDE.md` holds. The ones that shape this plan:
 
 ## 10. Open questions
 
-Each has a recommendation, which stands unless the owner says otherwise.
+Each has a recommendation, which stands unless the owner says otherwise. Decided on 1 Dec and
+moved into the text: he takes three things (§6.1), and the domain is the deep sea (§6.3).
 
 | # | Question | Recommendation |
 |---|---|---|
@@ -331,9 +363,7 @@ Each has a recommendation, which stands unless the owner says otherwise.
 | Q6 | What is on the 3 Jan test? | Unknown. When the teacher says, decide then. If it is a unit test, the first thing to add is practice on the negative of *to be*. |
 | Q7 | Can the owner export his November save? | If yes, the model's guesses are replaced before list 2 opens. |
 | Q8 | Does he play every day, Saturdays included? | The model assumes six sittings a week. Fewer than that, and list 1 and 2 need the Q1 rule. |
-| Q9 | How many things does he take, and may he take any kind? | Three, of any kind he owns. Fewer than that and the companions crowd out everything else. |
-| Q10 | **What is the new domain?** This must be settled before M1, because the crossing is the first thing he sees. | One world, chosen by the owner, who knows what he likes now. It needs a name, a hero title, six box names and five territories, and it must fit the posture: the words hide and he comes for them. Three candidates: a deep-sea expedition (words hide in the dark, five depths), a vault-breaker (each word is a lock and its letters are the code), a night museum (words slip out of the exhibits after closing). |
-| Q11 | If the 3 Jan test needs November's grammar practice, how does he reach it? | Decide with Q6. The likely answer is to bring that practice into the new domain, not to reopen the old world. |
+| Q9 | If the 3 Jan test needs November's grammar practice, how does he reach it? | Decide with Q6. The likely answer is to bring that practice into the new domain, not to reopen the old world. |
 
 ## 11. Build plan
 
@@ -341,7 +371,7 @@ Test-facing work first. Each milestone is a pull request; the owner publishes.
 
 | | What | When |
 |---|---|---|
-| M1 | The front door and the crossing (§6.1), with the new domain's name, colours and box names. The screen loop: intro ladder, the two cards, the six boxes, the sitting with its cap, the game's keyboard, speech, the save, lists 1 and 2 with syllables and traps, the test page. **List 1 opens the day this is published.** | As soon as this plan and Q10 are agreed |
+| M1 | The front door and the crossing (§6.1), with the new domain's name, colours and box names. The screen loop: intro ladder, the two cards, the six boxes, the sitting with its cap, the game's keyboard, speech, the save, lists 1 and 2 with syllables and traps, the test page. **List 1 opens the day this is published.** | As soon as this plan is agreed |
 | M2 | Paper: the four pages and the parent's pages for lists 1 and 2, the done-on-screen gate, seals, the parent's screen, memory tricks. | Before list 1 is done on screen, about 8 Dec |
 | M3 | The domain's map, flags, the new mystery box pool and the streak, lists 3 to 5 and their paper, free practice, the story if agreed. | Before 21 Dec |
 | M4 | The model rerun on his own numbers; the gaps or the gate adjusted if they need it; the 3 Jan decision. | When a week of sittings exists |
