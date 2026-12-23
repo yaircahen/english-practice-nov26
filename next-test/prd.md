@@ -21,16 +21,17 @@ From the teacher's example. No points are printed on it.
 | # | Task | Items | What he does | New to him? |
 |---|---|---|---|---|
 | T1 | Plurals table: singular given | 20 | Writes the plural | Yes |
-| T2 | *There is / There are* | 10 | Writes the two words at the start of the sentence | No |
+| T2 | *There is / There are* | 10 | Writes the two words at the start of the sentence | Done once, with help |
 | T3 | Prepositions of place, with a picture of a room | 8 | Writes one of seven: in, on, under, between, behind, in front of, near | Partly |
 | T4 | Sentences about the same picture | 5 | Writes five whole sentences, unaided | Seen in November, on other content |
 
 On the page, T2 is lettered "D", so there may be sections A to C that we have not seen (§10, Q2).
 
-**What the filled-in example shows.** T2 is complete and all ten answers are right. T1, T3 and
-T4 are not filled in (there are faint marks in the plurals table that cannot be read). So T2
-needs keeping, and T1, T3 and T4 are where the work is. Two words in the sentences carry the
-teacher's handwritten Hebrew, so the picture's nouns need practice too.
+**What the filled-in example shows.** Only T2 is filled in, and it was done with a parent's
+support (owner, 23 Dec). So it is not evidence of what he can do alone: **there is no unaided
+baseline for any of the four tasks**, and all four are taught from the start. His first sitting
+is the baseline. Two words in the sentences carry the teacher's handwritten Hebrew, so the
+picture's nouns need practice too.
 
 None of this is ever shown or said to him.
 
@@ -122,13 +123,14 @@ One card holds one fact. 54 cards in three stacks.
 - A miss shows how close it was: the right letters light, the wrong spot shows the right one.
 - A meeting with a new card is teaching and moves no box.
 
-### 4.3 Teaching a shape
+### 4.3 Teaching a shape or a pattern
 
-The first time a shape appears, three steps, about a minute:
+The first time a plural shape or a *There is / are* pattern appears, three steps, about a minute:
 
-1. **See** three words of the shape change, with the letters that move lit up.
-2. **Spot** which of two endings a fourth word takes.
-3. **Type** a fifth.
+1. **See** three examples, with the part that decides the answer lit up: the letters that move,
+   or the word that says one or many.
+2. **Spot** which of two answers a fourth takes.
+3. **Answer** a fifth alone: type the plural, or pick *There is* or *There are*.
 
 ### 4.4 The writing track (T4)
 
@@ -196,8 +198,8 @@ per sitting.
 - His accuracy moves this more than any rule: at 8 sittings, 10 points worse gives 77 / 65 /
   49%, 10 points better 98 / 97 / 94%.
 - **Sittings must not be cut short.** Capped at 11 minutes, prepositions fall to 23% ready.
-- *There is / are* reads low for a task he already got right, because the model assumes the
-  same accuracy for every stack. The first sitting replaces the guesses.
+- The same accuracy is assumed for every stack, since there is no unaided answer to go on. The
+  first sitting replaces the guesses.
 - The model leaves out paper, which only adds.
 
 ## 6. Game design
