@@ -1,6 +1,7 @@
 # The January test: PRD
 
-Draft 2, 23 Dec 2026. Not yet agreed by the owner. Nothing is built.
+Draft 2, 23 Dec 2026. The domain is decided (§6.1); the rest is not yet agreed by the owner.
+Nothing is built.
 
 Draft 2 changes four things from draft 1: the game stays in the deep sea (§6), whole-sentence
 writing moves mostly to paper (§4.4), the room's nouns get their own cards (§4.1), and the
@@ -269,8 +270,8 @@ the sea. So this is a side dive, not a new world:
 
 - **Why not a new world.** It would be his third in two months, and it would leave a
   three-week-old story, his name and his three things behind. What is new here is the place
-  and the four things to do in it. A detective agency was draft 1's idea; it stays as the
-  alternative (§10, Q4).
+  and the four things to do in it. Decided by the owner on 23 Dec, over draft 1's
+  detective agency.
 - **What it reuses.** The look (dark water, the word in the lamp's beam, reading-friendly
   type), the game's own keyboard, the voice, the box names, the lines he already knows.
 - **His name and his three things come along.** The game reads the dictation save once, to
@@ -356,14 +357,14 @@ About the cargo and the words, never about him. The words are "she", as in the e
 
 ## 10. Open questions
 
-Each recommendation stands unless the owner says otherwise.
+Each recommendation stands unless the owner says otherwise. Decided on 23 Dec and moved into
+the text: the game stays in the deep sea (§6.1).
 
 | # | Question | Recommendation |
 |---|---|---|
 | Q1 | Is the test on Sun 3 Jan? "Two weeks" from today is 6 Jan. | Plan for 3 Jan. A later date only adds sittings. |
 | Q2 | Are there other sections, and how many points is each? | Ask the teacher this week. |
 | Q3 | The dictation game holds lists 1 and 2 only, and both dictations are done. List 3 is due Sun 10 Jan. | Nothing to play there until it is built. Build list 3 by 3 Jan, so its screen work starts the day after the test, with paper from 7 Jan. |
-| Q4 | The deep sea, or a new world such as draft 1's detective agency? | The deep sea |
 | Q5 | Does the teacher accept T4 sentences in the frame of T3? | Assume yes. P2 will show how he writes them. |
 | Q6 | Which words that go their own way has the class learned beyond the example's? | The owner checks his notebook. Until then: man, tooth, fish, tomato. |
 | Q7 | Does he play on Saturdays and on 25 Dec? | The plan needs eight of the nine days. |
