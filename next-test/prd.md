@@ -1,296 +1,358 @@
 # The January test: PRD
 
-Draft 1, 23 Dec 2026. Not yet agreed by the owner. Nothing is built.
+Draft 2, 23 Dec 2026. Not yet agreed by the owner. Nothing is built.
+
+Draft 2 changes four things from draft 1: the game stays in the deep sea (§6), whole-sentence
+writing moves mostly to paper (§4.4), the room's nouns get their own cards (§4.1), and the
+schedule is a day-by-day plan checked by the model (§4.6, §5).
 
 ## 0. Summary
 
-Gilad has a test in about two weeks. The teacher's example ("Quiz") shows its shape: plurals,
-*There is / There are*, prepositions of place, and five written sentences about a picture.
+Gilad has a test in about two weeks. The teacher's example ("Quiz") shows its shape: a plurals
+table, *There is / There are*, prepositions of place with a picture of a room, and five written
+sentences about that picture.
 
-The plan is a small new game in its own repo, in a new domain, a **detective agency** (§6).
-It is screen only, one sitting a day of about 13 minutes, with typed answers wherever the test
-asks him to write. Printed papers in the teacher's shape are a separate sitting.
+The plan is a small game in its own repo. It is a **side dive of the deep-sea expedition** he
+is already on: a cargo ship has spilled its load on the seabed. One sitting a day, alone, about
+13 minutes, with typed answers where the test asks for a written word. Four printed papers in
+the teacher's shape are separate sittings with a parent.
 
-**The plan is built for Sunday 3 Jan.** The dictation sheet marks that day as a test, so it is
-assumed to be this one (§10, Q1). If the test is later, the extra days only help.
+**The plan is built for Sunday 3 Jan**, the day the dictation sheet marks as a test (§10, Q1).
+It needs the first sitting on **Friday 25 Dec**. With eight or nine sittings, about nine cards
+in ten are ready; with six, about six in ten (§5).
 
 ## 1. The test
 
 From the teacher's example. No points are printed on it.
 
-| # | Task | Items | What he does | New to him? |
-|---|---|---|---|---|
-| T1 | Plurals table: singular given | 20 | Writes the plural | Yes |
-| T2 | *There is / There are* | 10 | Writes the two words at the start of the sentence | Done once, with help |
-| T3 | Prepositions of place, with a picture of a room | 8 | Writes one of seven: in, on, under, between, behind, in front of, near | Partly |
-| T4 | Sentences about the same picture | 5 | Writes five whole sentences, unaided | Seen in November, on other content |
+| # | Task | Items | What he does |
+|---|---|---|---|
+| T1 | A plurals table: the singular is given | 20 | Writes the plural |
+| T2 | *There is / There are* | 10 | Writes the two words that open the sentence |
+| T3 | Prepositions of place, with a picture of a room | 8 | Writes one of seven, which are printed in the instruction: in, on, under, between, behind, in front of, near |
+| T4 | Sentences about the same picture | 5 | Writes five whole sentences, with no word bank |
 
-On the page, T2 is lettered "D", so there may be sections A to C that we have not seen (§10, Q2).
+The page looks cut from a longer one: T2 is lettered "D" and the others have no letter. There
+may be sections we have not seen (§10, Q2).
 
-**What the filled-in example shows.** Only T2 is filled in, and it was done with a parent's
-support (owner, 23 Dec). So it is not evidence of what he can do alone: **there is no unaided
-baseline for any of the four tasks**, and all four are taught from the start. His first sitting
-is the baseline. Two words in the sentences carry the teacher's handwritten Hebrew, so the
-picture's nouns need practice too.
+**What the filled-in example shows.** T2 is complete, the plurals table has faint pencil in
+it, and T3 and T4 are empty. All of it was done with a parent's support (owner, 23 Dec). So
+there is **no unaided baseline for any task**. All four are taught from the start, and the first
+sitting is the baseline (§4.2, "first look"). The teacher wrote the Hebrew over two of the
+room's nouns, so those nouns cannot be taken as known.
 
 None of this is ever shown or said to him.
 
-**What the plurals cover.** The example's twenty words fall into these shapes, and the game
-teaches the shape, not only the word:
+**What the tasks ask for, looked at closely.**
 
-| Shape | Such as |
-|---|---|
-| add `s` | bag → bags |
-| add `es` after s, x, sh, ch | box → boxes |
-| add `es` after o | potato → potatoes |
-| consonant + `y` → `ies` | baby → babies |
-| vowel + `y` keeps the `y` | monkey → monkeys |
-| `f` or `fe` → `ves` | shelf → shelves |
-| the middle changes | foot → feet |
-| its own form | child → children |
-| no change | sheep → sheep |
+- **T1 mixes look-alikes on purpose.** Words that take a plain `s` sit beside words that take
+  `es`, a `y` that changes beside a `y` that stays, and seven of the twenty do not follow a
+  rule at all. Learning twenty answers is not enough: the real test will probably use other
+  words of the same shapes.
+
+  | Shape | Such as | In the example |
+  |---|---|---|
+  | add `s` | bag → bags | 4 |
+  | add `es` after s, x, sh, ch | box → boxes | 3 |
+  | add `es` after o | potato → potatoes | 1 |
+  | consonant + `y` → `ies` | baby → babies | 2 |
+  | vowel + `y` keeps the `y` | monkey → monkeys | 1 |
+  | `f` or `fe` → `ves` | shelf → shelves | 2 |
+  | its own form | foot → feet, child → children | 5 |
+  | no change | sheep → sheep | 2 |
+
+- **T2 leans on T1.** Several of its nouns are plurals with no `s`, or words that do not change.
+  The clue is sometimes the small word before the noun (`a`, `an`, a number, `some`) and
+  sometimes only the noun.
+- **T3 gives him the seven words.** He copies, so the skill is the meaning, and knowing the
+  room's nouns. One item is about the page and the reader, not about the room.
+- **T4 has no bank, but the page is one.** The sentences of T3 are printed just above it, with
+  the frame and the nouns he needs. The method is: the same frame, other things.
 
 ## 2. Goals
 
 | Goal | Target | Checked by |
 |---|---|---|
 | The test | 90 or more | The teacher |
-| Plurals | 18 of 20 written right, on paper | The last paper |
-| *There is / are* | 10 of 10 | The last paper |
-| Prepositions | 8 of 8 | The last paper |
-| Sentences | 4 of 5 fully right, unaided | The last paper |
-| He wants to play | Opens it unasked | The parent |
+| Plurals, written by hand, with words he has not practised among them | 18 of 20 | Paper P4 |
+| *There is / are* | 10 of 10 | P4 |
+| Prepositions | 8 of 8 | P4 |
+| Sentences, alone | 4 of 5 fully right | P4 |
+| On the screen | 9 cards in 10 at Box 3 or higher by 2 Jan | The parent's screen |
+| He wants to play | He opens it unasked | The parent |
 
-Not a goal: minutes played, points, badges.
+Not goals: minutes played, points, badges.
 
 ## 3. Principles carried over
 
-These are settled. They came from the November game and the dictation season.
+Settled in the November game and the dictation season. They hold here unchanged.
 
-- **Kid-facing copy never mentions his level, pace or a weakness.** That covers app strings and
-  lines a parent reads aloud. The words are the ones to conquer, and humour is aimed at them.
-- **Nothing rewards speed.** No timers. Nothing is said to him about pace.
-- **He does well slowly and in order**, so every set gets a second look before "done".
-- **Progress comes only from recall after a gap.** Leitner boxes count sittings, not dates.
-- **Free practice never moves a card.**
-- **Paper and the game are separate.** The game never asks for a pen. Paper moves no box and
-  gives the game only a seal.
+- **Kid-facing copy never mentions his level, his pace or a weakness.** That covers app
+  strings and lines a parent reads aloud. The words are the ones to conquer; humour is aimed at
+  them.
+- **Nothing rewards speed.** No timers, no clock, nothing said about pace.
+- **Slowly and in order.** Every set and every paper gets a second look before "done".
+- **Progress comes only from recall after a gap.** Boxes count sittings, not dates. Free
+  practice never moves a card.
+- **Paper and the game are separate.** The game never asks for a pen. Paper moves no box; a
+  seal is the only thing it gives the game.
 - **Solo first.** The daily sitting is his, alone.
 - **Test-facing work is built first.**
-- **No publisher or teacher material in the repo**, beyond single vocabulary words. Every
+- **No teacher or publisher material in the repo** beyond single vocabulary words. Every
   sentence and picture is our own. The photos of the example are not committed.
 - **Visuals come from the domain.** No cream cards and pill buttons.
 - **Deployment is manual and is the owner's.** Work goes on branches.
 
-Two lessons from November shape this plan in particular:
+Three lessons from the last two rounds shape this plan:
 
-- A mix that leans one way teaches the lean (`has` after `I`). Every mixed set here is
-  balanced, so no answer can be guessed from habit.
-- What was held as cards but met too rarely was lost on the test. Every shape in §1 is met
-  again and again, not once.
+- **A lopsided mix teaches the lean.** A week of names as subjects tipped him to `has` after
+  `I`. Every mixed set here is balanced: as many *is* as *are*, as many plain `s` as `es`.
+- **What he met too rarely was lost.** November's lost points were on cards that existed but
+  seldom came up. Here every stack is opened by the fifth sitting and met at every sitting after.
+- **A new place in the sea is already promised.** The dictation plan's own answer for this
+  test (its Q9) was to bring the practice into the deep sea, not to open another world.
 
 ## 4. Learning design
 
 ### 4.1 The cards
 
-One card holds one fact. 54 cards in three stacks.
+64 cards in four stacks. One card holds one fact.
 
 | Stack | Cards | The front | He does |
 |---|---|---|---|
-| Plurals: the words | 20 from the example, 6 more irregular or unchanged | One thing on screen, its word | Types the plural |
-| Plurals: the shapes | 6, one for each rule in §1's first six rows | A word he has not met, different each time | Types the plural |
-| *There is / are* | 8 patterns, the sentence changes each time | A sentence with the opening missing | Picks *There is* or *There are*; from Box 2, types it |
-| Prepositions: meaning | 7 | The English word, heard and seen | Picks the picture that shows it |
-| Prepositions: in the room | 7 | The room, and a sentence with a gap | Picks the word; from Box 2, types it |
+| Plurals: words | 24: the example's twenty, and four more that go their own way (proposed: man, tooth, fish, tomato; §10, Q6) | One thing, and its word | Types the plural |
+| Plurals: shapes | 6, one for each rule | A word of that shape that he has not had on this card before | Types the plural |
+| *There is / are* | 8 patterns; the sentence is new each time | A sentence with its opening missing, and what the sonar sees | Picks; from Box 2, types the two words, capital included |
+| Prepositions | 7 meaning, 7 in a room | The word, or a room and a sentence with a gap | Picks the picture that shows it; fills the gap from the seven |
+| The room's nouns | 12 | The word, heard and seen | Taps that thing in the room |
 
-- The **shape cards** are the guard against learning twenty words and meeting a twenty-first on
-  the test.
-- The eight *There is / are* patterns: `a` + one, `an` + one, a number + many, `some` + many, a
-  plural with no `s` (mice, children), many with no `s` and no number (fish, sheep), one of an
-  unchanged word (`a deer`), and a bare plural (`flies`). Half take *is* and half take *are* in
-  every sitting.
-- **Every preposition item has one true answer.** Where the room allows two, the item is
-  redrawn.
+- **The shape cards are the guard** against twenty words learned and a twenty-first on the
+  test. A shape card is never the same word twice running.
+- **The eight *There* patterns:** `a` + one · `an` + one · a number · `some` · a plural
+  with an `s` and no small word · a plural with no `s` · an unchanged word, many · an
+  unchanged word after `a`. Four take *is* and four take *are*.
+- **Every preposition item has one true answer.** Where a room allows two (near or in front
+  of), the room is redrawn. One item in each set is about the page and the reader, as in T3.
+- **The nouns are met, not spelled.** The test page prints them; he has to know which is which.
 
-### 4.2 Leitner rules
+### 4.2 The rules
 
-- Four boxes. A card comes back after 1, 1, 2 and 3 sittings.
-- Right: up one box, at most once a day. Wrong: down one box, and he meets it again at the end
-  of the sitting with help, which moves nothing.
-- **Ready means Box 3.**
-- Marking is strict: one wrong letter is a miss. Capitals count only at the start of a sentence.
-- Nothing is marked until he commits the whole answer.
-- A miss shows how close it was: the right letters light, the wrong spot shows the right one.
-- A meeting with a new card is teaching and moves no box.
+- **Four boxes.** A card comes back after 1, 1, 2 and 3 sittings. **Ready is Box 3.**
+- Right: up one box, at most once a day. Wrong: down one box, then once more at the end of the
+  sitting with help, which moves nothing.
+- **Marking is strict.** One wrong letter is a miss. A capital counts only where a sentence
+  opens.
+- **Nothing is marked until he commits** the whole answer.
+- **A miss shows how close it was:** the right letters light up and the wrong spot shows the
+  right letter.
+- **First look.** Each card is shown once before it is taught. Right at first look: it starts
+  in Box 2 and its teaching is skipped. This is the baseline we do not have, and it keeps what
+  he already knows (in, on, under, a plain `s`) from taking minutes. It is played as scouting.
+- **A card missed four times** goes to the parent's screen for a memory trick of his own, as
+  in the dictation season.
 
 ### 4.3 Teaching a shape or a pattern
 
-The first time a plural shape or a *There is / are* pattern appears, three steps, about a minute:
+About a minute, once, when the first look was not right:
 
-1. **See** three examples, with the part that decides the answer lit up: the letters that move,
-   or the word that says one or many.
+1. **See** three examples, with the deciding part lit: the letters that change, or the word
+   that says one or many.
 2. **Spot** which of two answers a fourth takes.
-3. **Answer** a fifth alone: type the plural, or pick *There is* or *There are*.
+3. **Do** a fifth alone.
 
-### 4.4 The writing track (T4)
+A look-alike pair is taught in the same sitting and then mixed (`box → boxes` with
+`bag → bags`; `baby → babies` with `monkey → monkeys`).
 
-Five sentences with nothing given is the hardest task and cannot be a card. It climbs one rung
-a day where the last rung was clean.
+### 4.4 The log (T4)
+
+Five sentences with nothing given cannot be a card. On screen it is a ladder, two sentences a
+sitting, one rung up after a clean day. The five-sentence task itself is done on paper (§4.5).
 
 | Rung | He gets | He does |
 |---|---|---|
-| 1 | All the word tiles in the bank | Builds the sentence |
-| 2 | Tiles with two extras | Builds it, with the right capital and full stop |
-| 3 | The frame (`The ___ is ___ the ___.`) | Types the whole sentence |
-| 4 | The picture and a bank of nouns | Types the whole sentence |
-| 5 | The picture alone | Types five sentences, then looks them over |
+| 1 | A room, and exactly the tiles of one true sentence | Builds it |
+| 2 | Spare tiles too: both *is* and *are*, a second preposition | Builds it, capital and full stop included |
+| 3 | The frame, with the noun and the preposition missing | Types those |
+| 4 | The room with its things named | Types a whole sentence of his own choice |
 
-Two sentences a sitting at first, five in the last three sittings. Any true sentence with
-correct grammar from the game's frames counts, including *There is / There are*, so T4 also
-keeps T2 warm. A sentence the game cannot judge goes to the parent's screen, not to a miss.
+- At rung 4 the game checks the sentence against the room: it knows where everything is. Any
+  true sentence in the taught frames counts (`The … is/are … the …`, `There is/are … the …`).
+- A sentence the game cannot judge goes to the parent's screen and is never a miss.
+- **He hides things himself.** Once a sitting he may move two things in the room and then
+  writes where they are now. This is his own content, and it is the hiding game of §6.
 
-### 4.5 A sitting
+### 4.5 Paper
 
-About 13 minutes, once a day, in this order:
+Four papers in the teacher's shape, A4, each with a key and a page for the parent. Our own
+words, sentences and rooms; half the plural words on each are ones the game has not used.
 
-1. **New cards**, taught first.
-2. **The boxes**: due cards, highest box first, the three stacks mixed.
-3. **The report**: the writing sentences.
-4. **The close**: what was solved, the mystery box, "come back tomorrow".
-
-No new card after 14 minutes. The last two sittings add no new cards. He chooses which room to
-search first; that choice never changes what is due.
-
-### 4.6 Paper
-
-Four papers in the teacher's shape, A4, each with a key and a page for the parent. All
-sentences and pictures are our own.
-
-| Paper | When | Content |
+| Paper | Day | Tasks |
 |---|---|---|
-| P1 | after the third sitting | Plurals and *There is / are* |
-| P2 | after the fifth | Prepositions and five sentences |
-| P3 | 31 Dec or 1 Jan | All four tasks |
+| P1 | Sun 27 Dec | Plurals (the rule shapes) and *There is / are* |
+| P2 | Tue 29 Dec | Prepositions and five sentences |
+| P3 | Thu 31 Dec | All four |
 | P4 | Sat 2 Jan | All four, the teacher's format exactly |
 
-He marks with the parent, against the key. A task that comes out clean earns a secret phrase
-that puts a seal on its case file. The parent's page says to cover the key until the second
-look is done.
+The parent's page gives the method, in lines about the method and never about him:
+
+- **The paper is his until the second look is done.** Then the key comes out and you go over
+  it together. Support comes at the marking, so the paper shows what the game cannot see.
+- **T3: a finger on both things in the picture** before writing.
+- **T4: the page is the bank.** The frame and the nouns are printed in the task above.
+- **The second look has three checks:** a capital, *is* or *are*, a full stop.
+- No clock.
+
+A task that comes out clean earns its secret phrase, which opens a lock on the cargo chest.
+
+### 4.6 The nine sittings
+
+Boxes count sittings, so a missed day pushes this plan back a day and breaks nothing.
+
+| Sitting | Day | New |
+|---|---|---|
+| 1 | Fri 25 Dec | Plain `s` and `es` (9 cards) · four *There* patterns · in, on, under · four nouns |
+| 2 | Sat 26 Dec | `ies`, `ys`, `oes` (8) · two *There* patterns · near, behind · four nouns |
+| 3 | Sun 27 Dec | `ves` and three words that go their own way (6) · in front of, between · four nouns |
+| 4 | Mon 28 Dec | Four more own-way words · the two *There* patterns with no `s` to see |
+| 5 | Tue 29 Dec | The three words that do not change |
+| 6 to 9 | 30 Dec to 2 Jan | Nothing new |
+
+A sitting runs in this order: first looks and teaching, the due cards (highest box first, the
+stacks mixed), the log, the close. No card starts after 14 minutes; what is left comes first
+tomorrow.
 
 ## 5. The math
 
-`model.py` plays the screen sittings 2,000 times. Run it with `python3 model.py`.
+`model.py` plays the plan of §4.6 three thousand times with the rules of §4.2. Run it with
+`python3 model.py`.
 
-**Assumptions, all guesses:** the chance of a right answer is 70% in Box 1, then 80%, 88% and
-92%; a plural takes 15 seconds, *There is / are* 10, a preposition 8, teaching a card 30, a
-retry 12; writing takes 3 minutes; 11 new plurals, 8 *There* and 7 preposition cards at most
-per sitting.
+**It assumes** (all guesses until he has played): a right answer 70% of the time in Box 1,
+then 80%, 88% and 92%; 15 seconds for a plural, 11 for *There*, 8 for a preposition, 6 for a
+noun; a minute to teach a shape; three minutes for the log. It leaves out the first look and
+paper, which can only help.
 
-| Sittings | Plurals ready | *There* ready | Prepositions ready | Mean length |
-|---|---|---|---|---|
-| 6 | 75% | 67% | 31% | 14.1 min |
-| 7 | 82% | 77% | 66% | 13.8 min |
-| 8 | 90% | 85% | 76% | 13.1 min |
-| 9 | 93% | 91% | 84% | 12.6 min |
+| Sittings before the test | Cards ready, every stack | A sitting |
+|---|---|---|
+| 6 | 53 to 62% | 14 min |
+| 7 | 73 to 77% | 13.7 min |
+| 8 | 83 to 86% | 13.2 min |
+| 9 | 89 to 91% | 12.8 min |
+| 11 (a test on 6 Jan) | 95 to 96% | 12 min |
 
-- From 25 Dec to 2 Jan there are **9 sittings**; with one missed day, 8. So the game has to be
-  playable by **25 Dec**.
-- His accuracy moves this more than any rule: at 8 sittings, 10 points worse gives 77 / 65 /
-  49%, 10 points better 98 / 97 / 94%.
-- **Sittings must not be cut short.** Capped at 11 minutes, prepositions fall to 23% ready.
-- The same accuracy is assumed for every stack, since there is no unaided answer to go on. The
-  first sitting replaces the guesses.
-- The model leaves out paper, which only adds.
+- **Each day lost before the test costs about ten points of readiness.** The first sitting
+  has to be on 25 Dec, so the build has to be done on 24 Dec.
+- No sitting passes 14.4 minutes.
+- His real accuracy moves this more than any rule. At eight sittings: ten points worse gives
+  about 66% ready, ten points better about 96%. The guesses are replaced after three sittings
+  (§8, M4).
 
 ## 6. Game design
 
-### 6.1 The domain: the detective agency
+### 6.1 The lost cargo
 
-He has played two worlds, and each one's pull came from being new. This one is a detective
-agency. Overnight the words turned a room upside down, and he takes the case.
+He is three weeks into the deep-sea expedition, as captain of his submarine, with three
+things he chose to bring. The dictation plan already said this test's practice should come to
+the sea. So this is a side dive, not a new world:
+
+> The sonar picks up something off the route. A cargo ship has spilled its load across the
+> seabed, next to a cabin that sank whole. Nothing is where it should be.
 
 | Task | In the game | Hebrew (first draft) |
 |---|---|---|
-| Plurals | **The copier.** One thing goes in; spell the plural right and a crowd of them comes out. | מכונת ההכפלה |
-| *There is / are* | **The inventory** of what was left behind | רשימת הממצאים |
-| Prepositions | **The room.** Find where each thing got to. | זירת המעשה |
-| Sentences | **The report** that closes the case | הדוח |
-| A box | A clue's strength: rumour, clue, evidence, proof. Evidence (Box 3) is "ready". | שמועה · רמז · ראיה · הוכחה |
-| A seal from paper | A stamp on the case file | חותמת |
-| The test | The day in court. It happens at school. | יום המשפט |
+| Plurals | **The shoal.** One of a thing drifts past. Spell its plural and the whole shoal of them swims through. | הלהקה |
+| *There is / are* | **The sonar.** It pings what is ahead: one, or many. He reports. | הסונאר |
+| Prepositions and nouns | **The cabin.** Everything in it has floated somewhere odd. | התא הטבוע |
+| Sentences | **The captain's log** | יומן הקברניט |
+| The four boxes | The first four lights of the expedition: shadow, spark, lantern, searchlight. Lantern is "ready", as there. | צל · ניצוץ · פנס · זרקור |
+| A paper seal | A lock on the cargo chest | חותם |
+| The test | The big dive. It happens at school. | הצלילה הגדולה |
 
-**The look:** a night-time desk and pinboard, a torch beam, paper case files, red string
-between clues. The word he works on sits in the beam, dark letters on a light slip, in the
-reading-friendly type of November (wide letters, generous spacing, no italics, no all-caps).
+- **Why not a new world.** It would be his third in two months, and it would leave a
+  three-week-old story, his name and his three things behind. What is new here is the place
+  and the four things to do in it. A detective agency was draft 1's idea; it stays as the
+  alternative (§10, Q4).
+- **What it reuses.** The look (dark water, the word in the lamp's beam, reading-friendly
+  type), the game's own keyboard, the voice, the box names, the lines he already knows.
+- **His name and his three things come along.** The game reads the dictation save once, to
+  copy them, and never writes it (§7).
+- **No danger to him**, as before: nothing runs out and nothing chases.
 
 ### 6.2 Core drives
 
+He is a returning player, so nothing here is a new prize or a new currency.
+
 | Drive | Here | Guardrail |
 |---|---|---|
-| Meaning | He is the detective and the words are the culprits | Never about him |
-| Progress | Clue strength, case files closing | Only from recall after a gap |
-| Creativity | He hides things in the room himself, then writes where they are; he picks which room first | The choice never changes what is due |
-| Ownership | His office fills with what he solved; his detective's name and badge | |
-| Social | He reports to the chief: once, the parent is the one who writes and he catches the slips | No comparing |
+| Meaning | The words hide and he is coming for them | Never about him |
+| Progress | A card's light grows; the cargo list fills in | Only from recall after a gap |
+| Creativity | He hides things in the cabin himself (§4.4); he chooses shoal, sonar or cabin first | The choice never changes what is due |
+| Ownership | What he recovers rides in the submarine beside his three things | |
+| Social | The parent holds the key and the phrases on paper; once, the parent writes the log and he catches the slips | No comparing |
 | Scarcity | One sitting a day | The cap protects the spacing |
-| Curiosity | Who did it: one suspect card flips per finished sitting, and the last flips on the eve of the test. A mystery box. | Loot never touches a card |
+| Curiosity | What the ship was carrying: one crate opens after each finished sitting, the last on 2 Jan | A crate never touches a card |
 | Loss | A miss is one box down | No lives, no timers, no streak to break |
 
-The copier is the signature moment: typing `mouse` → `mice` fills the desk with mice. It is
-the reward, and it lasts two seconds and can be tapped through.
+**The shoal is the moment the game is built around.** Type `mice` and the screen fills with
+mice in diving helmets. It lasts two seconds and can be tapped through. The humour is the
+cargo: a sheep that looks exactly like the other sheep.
 
 ### 6.3 Draft lines
 
-Every line is about the case or the words. Hebrew words for the words are "she".
+About the cargo and the words, never about him. The words are "she", as in the expedition.
 
 | Moment | Line |
 |---|---|
-| Opening | הלילה מישהו הפך את החדר. יש חשודות: מילים. |
-| The copier | אחת נכנסת. כמה ייצאו? |
-| Right | הדפוס נמצא. עכשיו יש {word} בכל המשרד. |
-| A miss | כמעט. אות אחת מסתתרת. |
-| The room | משהו זז. איפה הוא עכשיו? |
-| The report | בלי דוח אין תיק. כתוב מה ראית. |
-| Ready | ראיה. {word} כבר לא יכולה להכחיש. |
-| Done for today | המשרד נסגר. החשודות ינסו להתחבא עד מחר. |
+| Opening | הסונאר קלט משהו מחוץ למסלול. ספינת משא שפכה כאן את כל המטען שלה. |
+| First look | סיור ראשון. מה כבר מוכר כאן? |
+| The shoal | אחת עברה כאן. איך קוראים לכל הלהקה? |
+| Right | כל הלהקה יצאה מהמחבוא. {word} בכל מקום. |
+| A miss | כמעט כולה דולקת. אות אחת נשארה בחושך. |
+| The sonar | הסונאר מצפצף. אחד שם, או הרבה? |
+| The cabin | בתא הזה שום דבר לא נשאר במקום. איפה זה עכשיו? |
+| Hiding | עכשיו אתה מחביא. שני דברים, לאן שתרצה. |
+| The log | מה שלא כתוב ביומן, לא קרה. כתוב מה רואים. |
+| Ready | פנס. {word} כבר לא יכולה להתחבא. |
+| Done for today | הצוללת נחה עד מחר. המטען לא הולך לשום מקום. |
 
 ## 7. Product
 
-- **New repo.** Proposed name `english-practice-jan27`. Vanilla JS, no build step, no backend,
-  state in `localStorage`, under a new key (GitHub Pages shares storage between the owner's
-  repos).
+- **A new repo**, proposed name `english-practice-jan27`. Vanilla JS, no build step, no
+  backend, state in `localStorage`.
 - **Files:** `index.html`, `app.js`, `content.js`, `styles.css`, `paper.html`, `papers.js`,
-  `test.html`, `model.py`, `prd.md`, `CLAUDE.md`, `README.md`.
-- **The game's own keyboard**, as in the dictation game, so the iPad cannot correct or suggest.
-  It adds a full stop and a shift key for the sentences.
-- **Audio:** the device's English voice, slowed.
-- **Pictures:** our own SVG rooms. Objects are separate pieces, so one drawing gives many
-  questions and the hiding game.
-- **Parent's screen:** what is due, what keeps slipping, the sentences waiting for a look, the
-  paper phrases.
-- **Address:** a new Pages address, so a new icon on his home screen.
+  `test.html`, `model.py`, `prd.md`, `CLAUDE.md`, `README.md`, and the two framework references.
+- **Started from the dictation game's code**, copied in: the keyboard, the voice, the box
+  arithmetic, the save, the look. The keyboard gains a shift key and a full stop.
+- **Saves.** Its own key, `hey1-cargo-v1`. Published under the same account, it shares the
+  browser's storage with the dictation game, so it reads `hey1-dictation-v1` once for his name
+  and his three things. If that save is not there, it asks his name.
+- **Rooms** are our own drawings in SVG with each thing a separate piece, so one room gives
+  many questions and he can move things. Three rooms: two cabins and a cargo hold.
+- **The parent's screen:** what is due, what keeps slipping, first-look results, log sentences
+  waiting for a look, the paper phrases.
+- **A test page** with sample saves, for local addresses only.
+- **Getting there.** A new address, so a new icon on his home screen. The dictation game
+  stays where it is and is not touched.
 
 ## 8. Build plan
 
 | | What | When |
 |---|---|---|
-| M1 | The repo. The sitting: all four tasks, the boxes, the keyboard, the writing rungs, one room, the test page. Enough of the look to feel like a new world. | 24 Dec, publish the same day |
-| M2 | Papers P1 and P2, seals, the parent's screen, two more rooms | By 27 Dec |
-| M3 | Papers P3 and P4, suspect cards, mystery box, the hiding game | By 30 Dec |
-| M4 | The model rerun on his own numbers; more items where he misses | 29 or 30 Dec |
-
-After the test, nothing else is planned.
+| M1 | The repo. The whole sitting: four stacks, first look, teaching, the boxes, the log's four rungs, one room, the shoal, the test page. | Thu 24 Dec, published that evening |
+| M2 | Papers P1 and P2 with keys and parent's pages; locks; the parent's screen; the second room | By Sun 27 Dec |
+| M3 | Papers P3 and P4; the crates; hiding; the third room | By Wed 30 Dec |
+| M4 | The model rerun on his own numbers after three sittings; more items where the misses are | Mon 28 Dec |
 
 ## 9. Risks
 
 | Risk | What we do |
 |---|---|
-| **The dictation season runs at the same time.** Its sitting is about 6 minutes, and its lists 3 to 5 were due for screen work from 21 Dec. | Recommended: pause it until 3 Jan (Q3). Both together are about 19 minutes. |
-| The first sitting slips past 25 Dec | M1 is the only thing that matters until it is published |
-| Three games in two months: the novelty is weaker | The copier and the room are things to do, not rewards to collect |
-| Twenty words learned, different ones on the test | The six shape cards |
-| Typing is slow for him and sittings run long | The cap, and due cards carry over; watch the first two sittings |
-| Typed spelling does not carry over to handwriting | The four papers |
+| The first sitting slips past 25 Dec | M1 is only the sitting. Everything else waits. |
+| The real test has sections we have not seen | Ask the teacher now (Q2). A new stack costs about half a day. |
+| The real test is weighted differently | No points are known. Plurals get the most cards because they have the most items and the most to learn. |
+| Typing is slow, and sittings run long | The 14-minute cap; due cards carry over. Watch the first two sittings. |
+| Typed plurals do not carry to handwriting | Four papers, half their plural words unpractised |
+| A third round in two months | The same captain and sea, with new things to do. Thirteen minutes, then it stops. |
+| The dictation of 10 Jan | Its list is not in the dictation game yet (Q3) |
 
 ## 10. Open questions
 
@@ -298,10 +360,11 @@ Each recommendation stands unless the owner says otherwise.
 
 | # | Question | Recommendation |
 |---|---|---|
-| Q1 | What is the exact date of the test? | Plan for Sun 3 Jan |
-| Q2 | Are there other pages or sections, and what are the points? | Ask the teacher. Until then, build the four tasks, plurals first. |
-| Q3 | Pause the dictation game until the test? | Yes. Resume on 3 Jan. Note that list 3 is due Sun 10 Jan and is not in that game yet, so it needs paper practice or a short build right after the test. |
-| Q4 | Is the detective domain right? | Show him the copier and see |
-| Q5 | Does the teacher accept `near` or `in front of` where both fit? | Our items avoid the question |
-| Q6 | Is *There is / are* with uncountables (`some milk`) on the test? | Not in the example; leave out |
-| Q7 | Does he play on Saturdays? | The model assumes one missed day |
+| Q1 | Is the test on Sun 3 Jan? "Two weeks" from today is 6 Jan. | Plan for 3 Jan. A later date only adds sittings. |
+| Q2 | Are there other sections, and how many points is each? | Ask the teacher this week. |
+| Q3 | The dictation game holds lists 1 and 2 only, and both dictations are done. List 3 is due Sun 10 Jan. | Nothing to play there until it is built. Build list 3 by 3 Jan, so its screen work starts the day after the test, with paper from 7 Jan. |
+| Q4 | The deep sea, or a new world such as draft 1's detective agency? | The deep sea |
+| Q5 | Does the teacher accept T4 sentences in the frame of T3? | Assume yes. P2 will show how he writes them. |
+| Q6 | Which words that go their own way has the class learned beyond the example's? | The owner checks his notebook. Until then: man, tooth, fish, tomato. |
+| Q7 | Does he play on Saturdays and on 25 Dec? | The plan needs eight of the nine days. |
+| Q8 | Is 13 minutes alone right, after six-minute dives? | Yes for two weeks. If the first two sittings say otherwise, the log moves to a second short sitting. |

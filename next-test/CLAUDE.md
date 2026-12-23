@@ -11,7 +11,7 @@ JS, no build step, no backend. State is in `localStorage`. The UI copy is Hebrew
   scripts a parent reads aloud. Nothing about getting stuck, being slow, improving, or "soon
   you'll be able to". The words are the ones to conquer. Humour targets the words, never him.
 - **Nothing rewards speed.** No timers. Never say anything to him about pace.
-- **Visuals come from the domain** (`prd.md` §6). No cream cards and pill buttons.
+- **Visuals come from the domain** (`prd.md` §6): the deep sea of the dictation game in `english-practice-nov26/dictation/`. No cream cards and pill buttons.
 - **Paper and the game are separate.** The game is screen only and never asks for a pen.
 - **Progress comes only from recall after a gap.** Free practice never moves a card.
 - **No publisher or teacher material in the repo** beyond single vocabulary words. Never quote
